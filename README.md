@@ -95,11 +95,11 @@ O estudo foi dividido em dois scripts : um para criptografar os arquivos fictíc
 
 **Código — Criptografia:**
 
-![Código de criptografia](/img/codigo-criptografia.png)
+![Código de criptografia](img/codigo_criptografia.png)
 
 **Resultado — Criptografia:**
 
-![Resultado após a criptografia do arquivo senhas](/img/senhas-criptografados.png)
+![Resultado após a criptografia do arquivo senhas](img/senhas-criptografadas.png)
 
 **Resultado — Criptografia:**
 
@@ -112,7 +112,7 @@ O estudo foi dividido em dois scripts : um para criptografar os arquivos fictíc
 
 **Resultado — Descriptografia:**
 
-![Resultado após a descriptografia do arquivo senhas](img/senhas-descriptografadas.png)
+![Resultado após a descriptografia do arquivo senhas](img/senhas-descriptografados.png)
 
 **Resultado — Descriptografia:**
 
