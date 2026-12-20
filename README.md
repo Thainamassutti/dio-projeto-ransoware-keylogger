@@ -150,7 +150,6 @@ O script monitora teclas pressionadas no teclado, armazena os caracteres tempora
 | `with keyboard.Listener(on_press=on_press) as listener:` | Inicia o ouvinte do teclado, ligando cada tecla pressionada à função `on_press`. |
 | `enviar_email()`<br>`listener.join()` | Inicia o ciclo de envio automático e mantém o programa em execução ouvindo o teclado. |
 
-> **📝 Observação técnica:** na linha `elif keyboard.Key.backspace:`, faltou a comparação `key ==`. Do jeito atual, como `keyboard.Key.backspace` sozinho é sempre avaliado como verdadeiro, qualquer tecla especial além de Espaço e Enter acaba registrando `[<]` em vez de cair no `else: pass`.
 
 ### Prints do Keylogger
 
