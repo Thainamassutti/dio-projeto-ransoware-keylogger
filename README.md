@@ -95,11 +95,11 @@ O estudo foi dividido em dois scripts : um para criptografar os arquivos fictíc
 
 **Código — Criptografia:**
 
-![Código de criptografia](img/codigo-criptografia.png)
+![Código de criptografia](/img/codigo-criptografia.png)
 
 **Resultado — Criptografia:**
 
-![Resultado após a criptografia do arquivo senhas](img/senhas-criptografados.png)
+![Resultado após a criptografia do arquivo senhas](/img/senhas-criptografados.png)
 
 **Resultado — Criptografia:**
 
