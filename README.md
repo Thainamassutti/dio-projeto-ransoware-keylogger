@@ -94,23 +94,23 @@ O estudo foi dividido em dois scripts : um para criptografar os arquivos fictíc
 > *Nota de segurança: o conteúdo da chave `chave.key` foi omitido por boas práticas.*
 
 **Código — Criptografia:**
-![Código de criptografia](codigo-criptografia.png)
+![Código de criptografia](img/codigo-criptografia.png)
 
 **Resultado — Criptografia:**
-![Resultado após a criptografia do arquivo senhas](senhas-criptografadas.png)
+![Resultado após a criptografia do arquivo senhas](img/senhas-criptografadas.png)
 
 **Resultado — Criptografia:**
-![Resultado após a criptografia do arquivo dados-confidenciais](dados-confidenciais-criptografados.png)
+![Resultado após a criptografia do arquivo dados-confidenciais](img/dados-confidenciais-criptografados.png)
 
 
 **Código — Descriptografia:**
-![Código de descriptografia](codigo-descriptografia.png)
+![Código de descriptografia](img/codigo-descriptografia.png)
 
 **Resultado — Descriptografia:**
-![Resultado após a descriptografia do arquivo senhas](senhas-descriptografadas.png)
+![Resultado após a descriptografia do arquivo senhas](img/senhas-descriptografadas.png)
 
 **Resultado — Descriptografia:**
-![Resultado após a descriptografia do arquivo dados-confidenciais](dados-confidenciais-descriptografados.png)
+![Resultado após a descriptografia do arquivo dados-confidenciais](img/dados-confidenciais-descriptografados.png)
 
 ---
 
@@ -149,10 +149,10 @@ O script monitora teclas pressionadas no teclado, armazena os caracteres tempora
 ### Prints do Keylogger
 
 **Código:**
-![Código do keylogger](codigo-keylogger.png)
+![Código do keylogger](img/codigo-keylogger.png)
 
 **Resultado:**
-![Resultado do teste do keylogger](resultado-keylogger-email.png)
+![Resultado do teste do keylogger](img/resultado-keylogger-email.png)
 
 ---
 
