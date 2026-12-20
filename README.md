@@ -94,22 +94,28 @@ O estudo foi dividido em dois scripts : um para criptografar os arquivos fictíc
 > *Nota de segurança: o conteúdo da chave `chave.key` foi omitido por boas práticas.*
 
 **Código — Criptografia:**
+
 ![Código de criptografia](img/codigo-criptografia.png)
 
 **Resultado — Criptografia:**
+
 ![Resultado após a criptografia do arquivo senhas](img/senhas-criptografadas.png)
 
 **Resultado — Criptografia:**
+
 ![Resultado após a criptografia do arquivo dados-confidenciais](img/dados-confidenciais-criptografados.png)
 
 
 **Código — Descriptografia:**
+
 ![Código de descriptografia](img/codigo-descriptografia.png)
 
 **Resultado — Descriptografia:**
+
 ![Resultado após a descriptografia do arquivo senhas](img/senhas-descriptografadas.png)
 
 **Resultado — Descriptografia:**
+
 ![Resultado após a descriptografia do arquivo dados-confidenciais](img/dados-confidenciais-descriptografados.png)
 
 ---
@@ -149,9 +155,11 @@ O script monitora teclas pressionadas no teclado, armazena os caracteres tempora
 ### Prints do Keylogger
 
 **Código:**
+
 ![Código do keylogger](img/codigo-keylogger.png)
 
 **Resultado:**
+
 ![Resultado do teste do keylogger](img/resultado-keylogger-email.png)
 
 ---
